@@ -1,0 +1,19 @@
+body{
+    font-family: Arial;
+    background:#f4f4f4;
+}
+
+.topo{
+    background:#222;
+    color:white;
+    padding:15px;
+    display:flex;
+    justify-content:space-between;
+}
+
+.box{
+    margin:40px;
+    padding:30px;
+    background:white;
+    border-radius:10px;
+}
